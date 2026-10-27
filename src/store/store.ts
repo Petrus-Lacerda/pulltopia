@@ -3,11 +3,13 @@ import { combineReducers, configureStore } from '@reduxjs/toolkit';
 import walletReducer from "./slices/walletSlice";
 import packsReducer from "./slices/packsSlice";
 import collectionReducer from "./slices/collectionSlice";
+import onboardingReducer from "./slices/onboardingSlice";
 
 const rootReducer = combineReducers({
     wallet: walletReducer,
     packs: packsReducer,
-    collection: collectionReducer
+    collection: collectionReducer,
+    onboarding: onboardingReducer
 });
 
 export type RootState = ReturnType<typeof rootReducer>;
