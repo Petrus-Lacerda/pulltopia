@@ -1,27 +1,29 @@
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit'
 
 interface onboardingState {
-    onboarding: object
+    hasVisited: boolean,
+    shopTutorialCompleted: boolean,
+    packsTutorialCompleted: boolean,
+    collectionTutorialCompleted: boolean
 }
 
 const initialState: onboardingState = {
-    onboarding: {
-        hasVisited: false,
-        shopTutorialCompleted: false,
-        packsTutorialCompleted: false,
-        collectionTutorialCompleted: false
-    }
+    hasVisited: false,
+    shopTutorialCompleted: false,
+    packsTutorialCompleted: false,
+    collectionTutorialCompleted: false
 }
 
 const onboardingSlice = createSlice({
     name: "onboarding",
     initialState,
     reducers: {
-        setOnboarding: (state, action: PayloadAction<object>) => { state.onboarding = action.payload },
-        addOnboarding: (state, action: PayloadAction<object>) => { state.onboarding = action.payload },
-        removeOnboarding: (state, action: PayloadAction<object>) => { state.onboarding = action.payload },
+        sethasVisited: (state, action: PayloadAction<boolean>) => { state.hasVisited = action.payload },
+        setshopTutorialCompleted: (state, action: PayloadAction<boolean>) => { state.shopTutorialCompleted = action.payload },
+        setpacksTutorialCompleted: (state, action: PayloadAction<boolean>) => { state.packsTutorialCompleted = action.payload },
+        setcollectionTutorialCompleted: (state, action: PayloadAction<boolean>) => { state.collectionTutorialCompleted = action.payload }
     }
 })
 
-export const { setOnboarding, addOnboarding, removeOnboarding } = onboardingSlice.actions
+export const { sethasVisited, setshopTutorialCompleted, setpacksTutorialCompleted, setcollectionTutorialCompleted } = onboardingSlice.actions
 export default onboardingSlice.reducer

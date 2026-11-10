@@ -2,6 +2,9 @@ header {
     position: fixed;
     width: 120px;
     height: 100vh;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 0;
 
     .menu {
         height: 100%;

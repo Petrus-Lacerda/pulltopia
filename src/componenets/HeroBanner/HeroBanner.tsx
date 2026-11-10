@@ -1,11 +1,27 @@
+import { Link } from "react-router"
+import { useAppSelector } from "../../store/hooks"
 import "./HeroBanner.scss"
 
 const HeroBanner = () => {
     return (
         <section>
             <h1>Pulltopia</h1>
-            <p>Welcome to Pulltopia</p>
-        </section>
+            {useAppSelector(state => state.onboarding.hasVisited) ?
+                <p>Your collection is waiting.</p>
+                :
+                <p>Welcome to Pulltopia<br />Open packs. Build your collection.</p>
+            }
+            {useAppSelector(state => state.onboarding.hasVisited) ?
+                <div>
+                    <Link to={"/packs"}>Open packs →</Link>
+                    <Link to={"/shop"}>Visit shop →</Link>
+                </div>
+                :
+                <div>
+                    <Link to={"/shop"}>Visit shop →</Link>
+                </div>
+            }
+        </section >
     )
 }
 
