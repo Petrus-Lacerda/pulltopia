@@ -4,7 +4,7 @@ import "./HeroBanner.scss"
 
 const HeroBanner = () => {
     return (
-        <section>
+        <section className="HeroBanner">
             <h1>Pulltopia</h1>
             {useAppSelector(state => state.onboarding.hasVisited) ?
                 <p>Your collection is waiting.</p>
