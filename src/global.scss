@@ -1,5 +1,17 @@
+@use "./assets/scss/mixins" as mixins;
+
 :root {
     /* Backgrounds */
+    --bg-homepage: #f4e6c1;
+    --bg-packs: #2f4a3d;
+    --bg-shop: #f4e2de;
+    --bg-collection: #ebe4f2;
+
+    --paper-hole: #000000;
+    --paper-line-homepage: #e8d9b3;
+    --paper-line-shop: #e9d5d1;
+    --paper-line-collection: #dfd7e7;
+
     --bg-primary: #222328;
     --bg-secondary: #292a30;
 
@@ -47,8 +59,77 @@ body {
     color: var(--text-primary);
 
     .main-content {
-        padding: 30px;
-        padding-left: 120px;
+        min-height: 100vh;
+        padding-right: 120px;
+
+        .paper {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: -1000;
+
+            .holes {
+                position: absolute;
+                @include mixins.flex($direction: column, $align: flex-start, $justify: space-around);
+                height: 100%;
+                left: 30px;
+                z-index: 2;
+
+                .hole {
+                    background-color: var(--paper-hole);
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 100%;
+                }
+            }
+
+            .lines {
+                position: absolute;
+                @include mixins.flex($direction: column, $align: flex-start, $justify: space-around);
+                height: 100%;
+                z-index: 1;
+
+                .line {
+                    height: 2px;
+                    width: 100vw;
+                    background-color: var(--paper-line);
+                }
+            }
+
+            &.homepage {
+                background-color: var(--bg-homepage);
+
+                .lines {
+                    .line {
+                        background-color: var(--paper-line-homepage);
+                    }
+                }
+            }
+
+            &.packs {
+                background-color: var(--bg-packs);
+            }
+
+            &.shop {
+                background-color: var(--bg-shop);
+
+                .lines {
+                    .line {
+                        background-color: var(--paper-line-shop);
+                    }
+                }
+            }
+
+            &.collection {
+                background-color: var(--bg-collection);
+
+                .lines {
+                    .line {
+                        background-color: var(--paper-line-collection);
+                    }
+                }
+            }
+        }
     }
 
     p,

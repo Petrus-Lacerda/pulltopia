@@ -1,11 +1,10 @@
-import HeroBanner from "../../componenets/HeroBanner/HeroBanner"
+import { Container } from "react-bootstrap"
 
 const Homepage = () => {
     return (
-        <div>
-            <HeroBanner />
+        <Container>
             <p>teste</p>
-        </div>
+        </Container>
     )
 }
 
