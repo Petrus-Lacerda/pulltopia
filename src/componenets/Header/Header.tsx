@@ -6,7 +6,7 @@ const Header = () => {
     return (
         <header>
             <nav className="menu" aria-label="Main navigation">
-                <NavLink to="/" end className="menu-item">
+                <NavLink to="/homepage" end className="menu-item">
                     <House size={18} aria-hidden="true" />
                     <span className="menu-item__label">Home</span>
                 </NavLink>

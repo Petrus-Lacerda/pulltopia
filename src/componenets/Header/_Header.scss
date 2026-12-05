@@ -4,7 +4,7 @@ header {
     height: 100vh;
     top: 50%;
     transform: translateY(-50%);
-    left: 0;
+    right: 0;
 
     .menu {
         height: 100%;
@@ -15,6 +15,7 @@ header {
         top: 50%;
         transform: translateY(-50%);
         justify-content: space-around;
+        align-items: flex-end;
         padding: 40px 0;
 
         &-item {
@@ -56,16 +57,17 @@ header {
                 aspect-ratio: 6 / 5;
                 background-color: inherit;
                 left: 0;
+                transform: scaleX(-1);
             }
 
             &::before {
                 top: 0;
-                transform: translateY(calc(-100% + 2px));
+                transform: translateY(calc(-100% + 2px)) scaleX(-1);
             }
 
             &::after {
                 bottom: 0;
-                transform: translateY(calc(100% - 2px)) scaleY(-1);
+                transform: translateY(calc(100% - 2px)) scale(-1);
             }
 
             &:nth-child(1) {
