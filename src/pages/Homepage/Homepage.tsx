@@ -4,7 +4,6 @@ const Homepage = () => {
     return (
         <div>
             <HeroBanner />
-            <p>teste</p>
         </div>
     )
 }

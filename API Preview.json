@@ -1,0 +1,137 @@
+// card
+{
+  "category": "Pokemon",
+  "id": "swsh3-136",
+  "illustrator": "tetsuya koizumi",
+  "image": "https://assets.tcgdex.net/en/swsh/swsh3/136",
+  "localId": "136",
+  "name": "Furret",
+  "rarity": "Uncommon",
+  "set": {
+    "cardCount": {
+      "official": 189,
+      "total": 201
+    },
+    "id": "swsh3",
+    "logo": "https://assets.tcgdex.net/en/swsh/swsh3/logo",
+    "name": "Darkness Ablaze",
+    "symbol": "https://assets.tcgdex.net/univ/swsh/swsh3/symbol"
+  },
+  "variants": {
+    "firstEdition": false,
+    "holo": false,
+    "normal": true,
+    "reverse": true,
+    "wPromo": false
+  },
+  "hp": 110,
+  "types": [
+    "Colorless"
+  ],
+  "evolveFrom": "Sentret",
+  "description": "It makes a nest to suit its long and skinny body. The nest is impossible for other Pokémon to enter.",
+  "stage": "Stage1",
+  "attacks": [
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "Feelin' Fine",
+      "effect": "Draw 3 cards."
+    },
+    {
+      "cost": [
+        "Colorless"
+      ],
+      "name": "Tail Smash",
+      "effect": "Flip a coin. If tails, this attack does nothing.",
+      "damage": 90
+    }
+  ],
+  "weaknesses": [
+    {
+      "type": "Fighting",
+      "value": "×2"
+    }
+  ],
+  "retreat": 1,
+  "regulationMark": "D",
+  "legal": {
+    "standard": true,
+    "expanded": true
+  }
+}
+// set
+{
+  "cardCount": {
+    "firstEd": 0,
+    "holo": 64,
+    "normal": 137,
+    "official": 189,
+    "reverse": 155,
+    "total": 201
+  },
+  "cards": [
+    {
+      "id": "swsh3-1",
+      "image": "https://assets.tcgdex.net/en/swsh/swsh3/1",
+      "localId": "1",
+      "name": "Butterfree V"
+    },
+    // ...
+    {
+      "id": "swsh3-136",
+      "image": "https://assets.tcgdex.net/en/swsh/swsh3/136",
+      "localId": "136",
+      "name": "Furret"
+    },
+    // ...
+    {
+      "id": "swsh3-201",
+      "image": "https://assets.tcgdex.net/en/swsh/swsh3/201",
+      "localId": "201",
+      "name": "Capture Energy"
+    }
+  ],
+  "id": "swsh3",
+  "legal": {
+    "expanded": true,
+    "standard": false
+  },
+  "logo": "https://assets.tcgdex.net/en/swsh/swsh3/logo",
+  "name": "Darkness Ablaze",
+  "releaseDate": "2020-08-14",
+  "serie": {
+    "id": "swsh",
+    "name": "Sword & Shield"
+  },
+  "symbol": "https://assets.tcgdex.net/univ/swsh/swsh3/symbol"
+}
+// single series
+{
+  "id": "swsh",
+  "logo": "https://assets.tcgdex.net/en/swsh/swshp/logo",
+  "name": "Sword & Shield",
+  "sets": [
+    {
+      "cardCount": {
+        "official": 107,
+        "total": 166
+      },
+      "id": "swshp",
+      "logo": "https://assets.tcgdex.net/en/swsh/swshp/logo",
+      "name": "SWSH Black Star Promos",
+      "symbol": "https://assets.tcgdex.net/univ/swsh/swshp/symbol"
+    },
+    // ...
+    {
+      "cardCount": {
+        "official": 159,
+        "total": 230
+      },
+      "id": "swsh12.5",
+      "logo": "https://assets.tcgdex.net/en/swsh/swsh12.5/logo",
+      "name": "Crown Zenith"
+    }
+  ]
+}

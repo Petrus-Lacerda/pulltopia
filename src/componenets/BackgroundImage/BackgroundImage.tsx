@@ -1,20 +1,20 @@
 import { getAssets } from "../../shared/functions"
 
-type imageParams = {
+type assetParams = {
     type: "icon" | "image",
     page: string;
     section?: string
     name: string
 }
 
-const BackgroundImage = (image: imageParams) => {
-    const src = getAssets(image)
+const BackgroundImage = (asset: assetParams) => {
+    const src = getAssets(asset)
 
     if (src === null) {
         return null
     }
 
-    return <img src={src} />
+    return <img className="background-image" src={src} />
 }
 
 export default BackgroundImage

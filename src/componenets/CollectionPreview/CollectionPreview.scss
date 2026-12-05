@@ -1,0 +1,24 @@
+@use "../../assets/scss/mixins" as mixins;
+
+.CollectionPreview {
+    @include mixins.flex($justify: flex-start);
+    gap: 18px;
+
+    .preview {
+        background-color: var(--bg-secondary);
+        padding: 12px 24px;
+        border-radius: 8px;
+        text-align: center;
+
+        .title {
+            margin-bottom: 4px;
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .value {
+            font-size: 14px;
+            font-weight: 500;
+        }
+    }
+}

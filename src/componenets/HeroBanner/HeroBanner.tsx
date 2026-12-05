@@ -1,10 +1,12 @@
 import { Link } from "react-router"
 import { useAppSelector } from "../../store/hooks"
 import "./HeroBanner.scss"
+import BackgroundImage from "../BackgroundImage/BackgroundImage"
 
 const HeroBanner = () => {
     return (
         <section className="HeroBanner">
+            <BackgroundImage type="image" page="homepage" name="banner-background" />
             <h1>Pulltopia</h1>
             {useAppSelector(state => state.onboarding.hasVisited) ?
                 <p>Your collection is waiting.</p>
